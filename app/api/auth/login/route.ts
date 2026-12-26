@@ -1,4 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
+
+export const dynamic = 'force-dynamic';
 import { prisma } from '@/lib/db';
 import { verifyPassword, signToken } from '@/lib/auth';
 import { loginSchema } from '@/lib/validation';
